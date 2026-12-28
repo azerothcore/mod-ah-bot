@@ -4,6 +4,7 @@
 
 #include "AuctionHouseMgr.h"
 #include "GameTime.h"
+#include "WorldSession.h"
 
 #include "AuctionHouseBot.h"
 #include "AuctionHouseBotCommon.h"
