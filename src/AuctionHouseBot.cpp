@@ -21,6 +21,7 @@
 #include "AuctionHouseMgr.h"
 #include "Config.h"
 #include "Player.h"
+#include "WorldConfig.h"
 #include "WorldSession.h"
 #include "GameTime.h"
 #include "DatabaseEnv.h"
